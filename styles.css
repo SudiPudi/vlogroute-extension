@@ -1,0 +1,32 @@
+#vlogroute-btn {
+  border: none;
+  border-radius: 18px;
+  height: 36px;
+  padding: 0 16px;
+  margin-right: 8px;
+  background-color: #0d9488;
+  color: #ffffff;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 36px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+#vlogroute-btn:hover {
+  background-color: #0f766e;
+}
+
+#vlogroute-btn:active {
+  background-color: #115e59;
+}
+
+#vlogroute-btn:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
